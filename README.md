@@ -1,5 +1,12 @@
 # Arkavo Node
 
+> [!WARNING]
+> **This repository is retired and archived.** It is no longer maintained and will not receive security updates.
+>
+> **Replacement:** [arkavo-org/activity](https://github.com/arkavo-org/activity) — a post-quantum (CNSA 2.0: SHA-384, ML-DSA-87, ML-KEM-1024, AES-256) witnessed transparency log (C2SP `tlog-tiles` via [arkavo-org/azul](https://github.com/arkavo-org/azul)) and Rust Policy Enforcement Point (`activity.arkavo.net`).
+>
+> **Why:** No live smart-contract blockchain uses CNSA 2.0 algorithms exclusively, and converting and maintaining a post-quantum fork of the Polkadot SDK is unnecessary when Arkavo is the sole writer. A witnessed, encrypted transparency log provides stronger judicial auditability with far less complexity.
+
 A Substrate-based blockchain optimized for Ink! smart contracts, designed for OpenTDF integration with attribute-based access control (ABAC) and entitlement management.
 
 ## Overview
